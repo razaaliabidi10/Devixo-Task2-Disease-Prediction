@@ -1,0 +1,6 @@
+Model,Training time (s),CV ROC-AUC,Accuracy,Precision,Recall,F1,Test ROC-AUC,Advantages,Limitations
+XGBoost,0.876,0.801,0.733,0.75,0.691,0.72,0.803,"Strong on tabular data, handles interactions","More settings to tune, harder to explain"
+Random Forest,7.214,0.8,0.735,0.758,0.683,0.719,0.803,"Captures non-linear effects, robust","Slower, harder to explain"
+KNN,0.041,0.794,0.731,0.757,0.671,0.711,0.796,"Simple, no assumptions about shape","Slow to predict, sensitive to scale and noise"
+Decision Tree,0.251,0.793,0.728,0.739,0.696,0.717,0.796,"Readable rules, no scaling needed","Unstable, overfits if deep"
+Logistic Regression,0.205,0.792,0.727,0.754,0.665,0.707,0.792,"Fast, coefficients are easy to explain",Only learns linear effects
